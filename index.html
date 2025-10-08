@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Memory Carousel — Horizontal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/tone@14.7.77/build/Tone.js"></script>
+  </head>
+  <body>
+    <section id="intro" class="intro">
+      <div class="intro-card">
+        <h1>Memory Carousel</h1>
+        <p class="intro-sub">Swipe → to wander through five memories.</p>
+        <p class="intro-text">
+          Each scene begins blurred. Move your mouse to reveal fragments; press
+          <strong>Listen</strong> for full recall.
+        </p>
+        <button id="startBtn" class="btn glass">Start Exploring</button>
+      </div>
+    </section>
+
+    <header class="topbar hidden" id="topbar">
+      <div class="pill" id="timeDistance">Time distance: —</div>
+      <div class="actions">
+        <button id="listenBtn" class="listen glass" aria-label="Listen">
+          Listen
+        </button>
+      </div>
+    </header>
+
+    <div id="yearOverlay" class="year-overlay"></div>
+
+    <main class="rail hidden" id="rail" aria-live="polite"></main>
+
+    <div id="hProgress" class="h-progress hidden">
+      <div id="hProgressFill"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
